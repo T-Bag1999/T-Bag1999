@@ -1,0 +1,15 @@
+{
+  "participant": {
+    "id": "P-001",
+    "name": "Voorbeeld Client",
+    "age": 28,
+    "gender": "V"
+  },
+  "test_name": "Voorbeeld Angstvragenlijst",
+  "responses": {
+    "q1": 2,
+    "q2": 1,
+    "q3": 0,
+    "q4": 3
+  }
+}

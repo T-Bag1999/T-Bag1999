@@ -1,0 +1,13 @@
+{
+  "name": "Voorbeeld Angstvragenlijst",
+  "items": [
+    {"id": "q1", "allowed": [0, 1, 2, 3]},
+    {"id": "q2", "allowed": [0, 1, 2, 3]},
+    {"id": "q3", "allowed": [0, 1, 2, 3], "reverse": true},
+    {"id": "q4", "allowed": [0, 1, 2, 3]}
+  ],
+  "norms": {
+    "mean": 6,
+    "std": 2
+  }
+}
